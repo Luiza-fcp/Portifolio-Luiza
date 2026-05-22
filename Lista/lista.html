@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lista</title>
+
+  <link rel="stylesheet" href="lista.css">
+</head>
+<body>
+
+  <h1> Lista</h1>
+  <div class="card">
+  <button onclick="mostrarInput()">Adicionar Itens</button>
+  <button onclick="atualizarLista()">Ver Lista</button>
+  <button onclick="limparLista()">Limpar Lista</button>
+
+  <!-- Área para digitar o item -->
+  <div id="inputArea" style="display:none; margin-top: 20px;">
+    <input type="text" id="novoItem" placeholder="Digite um item" />
+    <button onclick="adicionarItem()">Adicionar</button>
+  </div> 
+
+  <ul id="lista"></ul>
+</div>
+
+  <br>
+  <script src="lista.js"></script>
+  <button class="voltar" onclick="location.href='../index.html'">Voltar</button>
+</body>
+</html>
+ 
